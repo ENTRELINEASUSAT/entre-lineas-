@@ -90,16 +90,111 @@ footer{background:var(--ink);color:white;padding:26px 0}.foot{display:flex;align
 </div>
 <footer><div class="wrap foot"><strong>Entre Líneas</strong><p>Medio de comunicación universitario · Democracia, derechos humanos y sostenibilidad<br>Las ideas no se quedan en el margen.</p></div></footer>
 <script>
-const seed=[];
-let posts=[];try{posts=JSON.parse(localStorage.getItem("entrelineas_posts_v2")||"null")||seed}catch(e){posts=seed}
-let currentFilter="Todos";
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function render(){const list=posts.filter(p=>currentFilter==="Todos"||p.genre===currentFilter);const root=document.getElementById("articles");root.innerHTML="";document.getElementById("count").textContent=list.length+" "+(list.length===1?"publicación":"publicaciones");if(!list.length){root.innerHTML='<div class="empty">Todavía no hay textos en esta categoría. Puedes ser la primera persona en publicar.</div>';return}list.slice().reverse().forEach(p=>{const card=document.createElement("article");card.className="article";card.innerHTML=`<div class="type">${esc(p.genre)} · ${esc(p.topic||"Opinión")}</div><h3>${esc(p.title)}</h3><p class="summary">${esc(p.summary)}</p><div class="byline">Por ${esc(p.author)} · ${esc(p.date||"RECIENTE")}</div><a class="read" href="#" data-open="${p.id}">Leer texto →</a>`;root.appendChild(card)})}
-function showPost(id){const p=posts.find(x=>String(x.id)===String(id));if(!p)return;document.getElementById("mainHome").classList.add("hidden");const el=document.getElementById("articlePage");el.classList.remove("hidden");el.innerHTML=`<button class="btn light back" id="goBack">← Volver a los textos</button><div class="type-label">${esc(p.genre)}</div><div class="kicker">${esc(p.topic||"Opinión")}</div><h1>${esc(p.title)}</h1><p class="lead">${esc(p.summary)}</p><div class="byline">Por ${esc(p.author)} · ${esc(p.date||"RECIENTE")}</div><div class="article-text">${esc(p.content)}</div>`;document.getElementById("goBack").onclick=()=>{el.classList.add("hidden");document.getElementById("mainHome").classList.remove("hidden");window.scrollTo(0,0)};window.scrollTo(0,0)}
-document.addEventListener("click",e=>{const a=e.target.closest("[data-open]");if(a){e.preventDefault();showPost(a.dataset.open)}});
-document.querySelectorAll("[data-filter]").forEach(b=>b.addEventListener("click",e=>{e.preventDefault();currentFilter=b.dataset.filter;document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x.dataset.filter===currentFilter));render();document.getElementById("textos").scrollIntoView({behavior:"smooth"})}));
-document.getElementById("homeLink").addEventListener("click",e=>{e.preventDefault();document.getElementById("articlePage").classList.add("hidden");document.getElementById("mainHome").classList.remove("hidden");window.scrollTo(0,0)});
-document.getElementById("today").textContent=new Date().toLocaleDateString("es-PE",{weekday:"long",day:"numeric",month:"long",year:"numeric"});render();
+// Las publicaciones se leen desde la colección Markdown del repositorio de GitHub.
+const REPO_OWNER = "ENTRELINEASUSAT";
+const REPO_NAME = "entre-lineas-";
+const POSTS_PATH = "content/posts";
+let posts = [];
+let currentFilter = "Todos";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function parseMarkdownFile(raw, filename) {
+  let front = "", body = raw;
+  const match = raw.match(/^---\s*\r?\n([\s\S]*?)\r?\n---\s*\r?\n?/);
+  if (match) { front = match[1]; body = raw.slice(match[0].length); }
+  const meta = {};
+  front.split(/\r?\n/).forEach(line => {
+    const m = line.match(/^([\w-]+):\s*(.*)$/);
+    if (m) meta[m[1]] = m[2].replace(/^(["'])(.*)\1$/, "$2").trim();
+  });
+  const cleanBody = body.replace(/\r/g, "").trim();
+  const summary = cleanBody.replace(/^#+\s*/gm, "").split(/\n\s*\n/)[0].replace(/[*_`>#]/g, "").trim();
+  return {
+    id: filename,
+    title: meta.title || filename.replace(/\.md$/i, "").replace(/[-_]/g, " "),
+    author: meta.author || "Redacción",
+    genre: meta.category || meta.genre || "Artículo",
+    date: meta.date || "",
+    summary: summary.length > 230 ? summary.slice(0, 227) + "…" : summary,
+    content: cleanBody
+  };
+}
+function markdownToSafeHtml(text) {
+  return esc(text).split(/\n\s*\n/).map(par => {
+    let x = par.replace(/^### (.*)$/gm, "<strong>$1</strong>")
+      .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
+      .replace(/\*(.*?)\*/g, "<em>$1</em>")
+      .replace(/`(.*?)`/g, "<code>$1</code>")
+      .replace(/\n/g, "<br>");
+    return `<p>${x}</p>`;
+  }).join("");
+}
+function formatDate(value) {
+  if (!value) return "FECHA NO INDICADA";
+  const d = new Date(value + (String(value).length === 10 ? "T12:00:00" : ""));
+  return Number.isNaN(d.getTime()) ? esc(value) : d.toLocaleDateString("es-PE", {day:"numeric", month:"long", year:"numeric"});
+}
+function render() {
+  const list = posts.filter(p => currentFilter === "Todos" || p.genre === currentFilter);
+  const root = document.getElementById("articles"); root.innerHTML = "";
+  document.getElementById("count").textContent = list.length + " " + (list.length === 1 ? "publicación" : "publicaciones");
+  if (!list.length) { root.innerHTML = '<div class="empty">Todavía no hay publicaciones en esta categoría. Vuelve pronto.</div>'; return; }
+  list.forEach(p => {
+    const card = document.createElement("article"); card.className = "article";
+    card.innerHTML = `<div class="type">${esc(p.genre)}</div><h3>${esc(p.title)}</h3><p class="summary">${esc(p.summary)}</p><div class="byline">Por ${esc(p.author)} · ${esc(formatDate(p.date))}</div><a class="read" href="#post=${encodeURIComponent(p.id)}" data-open="${esc(p.id)}">Leer publicación →</a>`;
+    root.appendChild(card);
+  });
+}
+function showPost(id) {
+  const p = posts.find(x => String(x.id) === String(id)); if (!p) return;
+  document.getElementById("mainHome").classList.add("hidden");
+  const el = document.getElementById("articlePage"); el.classList.remove("hidden");
+  el.innerHTML = `<button class="btn light back" id="goBack">← Volver a las publicaciones</button><div class="type-label">${esc(p.genre)}</div><h1>${esc(p.title)}</h1><div class="byline">Por ${esc(p.author)} · ${esc(formatDate(p.date))}</div><div class="article-text">${markdownToSafeHtml(p.content)}</div>`;
+  document.getElementById("goBack").onclick = () => { el.classList.add("hidden"); document.getElementById("mainHome").classList.remove("hidden"); history.replaceState(null, "", location.pathname); window.scrollTo(0,0); };
+  window.scrollTo(0,0);
+}
+async function loadPosts() {
+  const root = document.getElementById("articles");
+  root.innerHTML = '<div class="empty">Cargando publicaciones…</div>';
+  try {
+    const url = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${POSTS_PATH}?ref=main`;
+    const response = await fetch(url, {headers:{"Accept":"application/vnd.github+json"}});
+    if (response.status === 404) { posts = []; render(); return; }
+    if (!response.ok) throw new Error("No se pudieron consultar las publicaciones.");
+    const files = await response.json();
+    const markdownFiles = files.filter(f => f.type === "file" && f.name.toLowerCase().endsWith(".md"));
+    const loaded = await Promise.all(markdownFiles.map(async f => {
+      const r = await fetch(f.download_url); if (!r.ok) return null;
+      return parseMarkdownFile(await r.text(), f.name);
+    }));
+    posts = loaded.filter(Boolean).sort((a,b) => String(b.date).localeCompare(String(a.date)));
+    render();
+    const hash = location.hash.match(/^#post=(.+)$/);
+    if (hash) showPost(decodeURIComponent(hash[1]));
+  } catch (err) {
+    root.innerHTML = '<div class="empty">No pudimos cargar las publicaciones en este momento. Intenta actualizar la página.</div>';
+    document.getElementById("count").textContent = "Publicaciones";
+  }
+}
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-open]");
+  if (a) { e.preventDefault(); const id = a.dataset.open; history.pushState(null, "", `#post=${encodeURIComponent(id)}`); showPost(id); }
+});
+document.querySelectorAll("[data-filter]").forEach(b => b.addEventListener("click", e => {
+  e.preventDefault(); currentFilter = b.dataset.filter;
+  document.querySelectorAll(".filter").forEach(x => x.classList.toggle("active", x.dataset.filter === currentFilter));
+  render(); document.getElementById("textos").scrollIntoView({behavior:"smooth"});
+}));
+document.getElementById("homeLink").addEventListener("click", e => {
+  e.preventDefault(); document.getElementById("articlePage").classList.add("hidden"); document.getElementById("mainHome").classList.remove("hidden");
+  history.replaceState(null, "", location.pathname); window.scrollTo(0,0);
+});
+window.addEventListener("popstate", () => {
+  const hash = location.hash.match(/^#post=(.+)$/);
+  if (hash) showPost(decodeURIComponent(hash[1]));
+  else { document.getElementById("articlePage").classList.add("hidden"); document.getElementById("mainHome").classList.remove("hidden"); }
+});
+document.getElementById("today").textContent = new Date().toLocaleDateString("es-PE", {weekday:"long",day:"numeric",month:"long",year:"numeric"});
+loadPosts();
 </script>
 </body>
 </html>
