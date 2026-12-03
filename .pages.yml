@@ -1,0 +1,38 @@
+media:
+  - name: media
+    label: Imágenes
+    input: public/images
+    output: /images
+
+content:
+  - name: posts
+    label: Publicaciones
+    type: collection
+    path: content/posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    fields:
+      - name: title
+        label: Título
+        type: string
+        required: true
+      - name: author
+        label: Autor
+        type: string
+        required: true
+      - name: category
+        label: Género periodístico
+        type: select
+        options:
+          values:
+            - Comentario
+            - Ensayo
+            - Columna
+            - Artículo
+            - Crítica
+            - Editorial
+      - name: date
+        label: Fecha de publicación
+        type: date
+      - name: body
+        label: Texto
+        type: rich-text
