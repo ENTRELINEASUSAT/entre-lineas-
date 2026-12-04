@@ -1,7 +1,7 @@
 ---
 title: "Del Coquito al algoritmo: ¿estamos aprendiendo o solo  encontrando respuestas?"
 antetitulo: "Educación, tecnología y pensamiento crítico  "
-author: " Vilchez Gonzales, Nataly Lizeth "
+author: Nataly Vilchez Gonzales
 category: Ensayo
 date: 2026-12-03
 ---
