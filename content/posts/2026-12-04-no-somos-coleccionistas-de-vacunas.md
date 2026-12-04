@@ -1,6 +1,7 @@
 ---
 title: No somos coleccionistas de vacunas
 author: " Mariajosé Guadalupe Gutiérrez Mestanza"
+category: Columna
 date: 2026-12-04
 ---
 Aunque nos pidan paciencia, el dengue no esperará a que nuestro sistema de salud termine de organizarse. Una vez más, el Perú se ve azotado por una nueva crisis sanitaria de dengue que pinta llegar a ser incluso peor que el que se vivió en 2023 y 2024; ante dicho problema, las autoridades han anunciado una compra masiva de vacunas, sin embargo ¿de qué sirve disponer de miles de dosis si no se gestiona una correcta distribución de estas? La lucha contra el dengue no puede medirse únicamente por las adquisiciones del Estado, sino por la protección que realmente llega a las personas.
