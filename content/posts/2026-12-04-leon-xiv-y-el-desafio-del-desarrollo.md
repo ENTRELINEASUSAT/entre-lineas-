@@ -4,7 +4,7 @@ antetitulo: "Más allá de la visita: Chiclayo ante su mayor oportunidad"
 subtitulo: >-
   La llegada del pontífice representa una oportunidad histórica para Lambayeque,
   pero las autoridades deben garantizar que el impacto económico, turístico y
-  social permanezca mucho después de su partida
+  social permanezca mucho después de su partida.
 author: Entre Líneas
 category: Editorial
 date: 2026-12-04
