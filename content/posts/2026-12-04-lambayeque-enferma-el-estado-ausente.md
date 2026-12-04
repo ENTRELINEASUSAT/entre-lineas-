@@ -1,6 +1,6 @@
 ---
 title: "Lambayeque enferma, el Estado ausente "
-author: Gálvez Quiroga, Aranxa Patricia
+author: Aranxa Gálvez Quiroga
 category: Ensayo
 date: 2026-12-03
 ---
