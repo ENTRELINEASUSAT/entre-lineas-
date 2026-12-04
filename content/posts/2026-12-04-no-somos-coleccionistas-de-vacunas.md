@@ -1,6 +1,6 @@
 ---
 title: No somos coleccionistas de vacunas
-author: " Mariajosé Guadalupe Gutiérrez Mestanza"
+author: " Mariajosé Gutiérrez Mestanza"
 category: Columna
 date: 2026-12-04
 ---
