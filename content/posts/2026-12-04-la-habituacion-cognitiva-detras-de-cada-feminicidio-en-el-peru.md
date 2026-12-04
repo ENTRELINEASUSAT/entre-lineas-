@@ -5,7 +5,7 @@ subtitulo: >-
   La normalización de la violencia no es únicamente un problema legal o
   policial, sino un daño psicológico a la sociedad que convierte la crueldad en
   rutina.
-author: Blancas Torres, Carolina Magdyel
+author: Carolina Magdyel Blancas Torres
 category: Artículo
 date: 2026-12-04
 ---
