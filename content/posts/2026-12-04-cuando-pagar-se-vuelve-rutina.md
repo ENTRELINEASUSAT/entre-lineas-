@@ -4,7 +4,7 @@ antetitulo: Extorsión en Lambayeque
 subtitulo: >-
   Las denuncias se multiplicaron por cuatro desde 2018, pero la mayoría de
   víctimas calla. En Chiclayo, el miedo ya funciona como un impuesto que el
-  Estado no logra desmontar.
+  Estado no logra desmontar
 author: Juan Diego Montenegro Pasco
 category: Artículo
 date: 2026-12-04
