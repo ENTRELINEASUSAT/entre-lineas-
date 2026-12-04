@@ -15,6 +15,14 @@ content:
         label: Título
         type: string
         required: true
+      - name: antetitulo
+        label: Antetítulo
+        type: string
+        required: false
+      - name: subtitulo
+        label: Subtítulo
+        type: string
+        required: false
       - name: author
         label: Autor
         type: string
