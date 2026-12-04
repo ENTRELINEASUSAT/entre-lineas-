@@ -1,6 +1,6 @@
 ---
 title: Promesas en pausa
-author: Juan Arturo Vásquez
+author: Juan Arturo Vásquez Solf
 category: Comentario
 date: 2026-12-04
 ---
