@@ -1,6 +1,10 @@
 ---
 title: La habitación cognitiva detrás de cada feminicidio en el Perú
 antetitulo: Una alarma apagada que nos incumbe a todos
+subtitulo: >-
+  La normalización de la violencia no es únicamente un problema legal o
+  policial, sino un daño psicológico a la sociedad que convierte la crueldad en
+  rutina.
 author: Carolina Magdyel Blancas Torres
 category: Artículo
 date: 2026-12-04
