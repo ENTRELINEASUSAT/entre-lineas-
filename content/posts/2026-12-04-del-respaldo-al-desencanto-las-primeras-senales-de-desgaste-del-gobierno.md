@@ -1,6 +1,6 @@
 ---
 title: "Del respaldo al desencanto: Las primeras señales de desgaste del Gobierno"
-author: Nataly Lizeth Vilchez Gonzales
+author: Nataly Vilchez Gonzales
 category: Columna
 date: 2026-12-04
 ---
