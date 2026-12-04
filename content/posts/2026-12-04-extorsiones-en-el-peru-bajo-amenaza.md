@@ -1,6 +1,6 @@
 ---
 title: "Extorsiones en el Perú: Bajo amenaza"
-author: Rocío Del Cielo Noblecilla Carranza
+author: Rocío Noblecilla Carranza
 category: Columna
 date: 2026-12-04
 ---
