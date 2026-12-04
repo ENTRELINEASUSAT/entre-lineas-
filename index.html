@@ -143,6 +143,7 @@ function render() {
   list.forEach(p => {
     const card = document.createElement("article"); card.className = "article";
    card.innerHTML = `<div class="type">${esc(p.genre)}</div>${p.antetitulo ? `<p class="antetitulo">${esc(p.antetitulo)}</p>` : ""}<h3>${esc(p.title)}</h3>${p.subtitle ? `<p class="subtitle">${esc(p.subtitle)}</p>` : ""}<p class="summary">${esc(p.summary)}</p><div class="byline">Por ${esc(p.author)} · ${esc(formatDate(p.date))}</div><a class="read" href="#post=${encodeURIComponent(p.id)}" data-open="${esc(p.id)}">Leer publicación →</a>`;
+    root.appendChild(card);
   });
 }
 function showPost(id) {
