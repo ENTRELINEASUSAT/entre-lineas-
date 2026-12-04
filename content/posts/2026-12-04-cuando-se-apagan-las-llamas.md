@@ -1,6 +1,6 @@
 ---
 title: Cuando se apagan las llamas
-author: Carolina Magdyel Blancas Torres
+author: Carolina Blancas Torres
 category: Columna
 date: 2026-12-04
 ---
