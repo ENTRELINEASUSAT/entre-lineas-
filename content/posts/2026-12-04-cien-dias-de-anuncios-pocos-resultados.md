@@ -1,0 +1,17 @@
+---
+title: Cien días de anuncios, pocos resultados
+author: Entre Líneas
+category: Editorial
+date: 2026-12-04
+---
+La presidenta Keiko Fujimori cumple cien días en el poder. Llegó con el lema “Vuelve el orden” y con la seguridad ciudadana como promesa central. Hoy, según las cifras oficiales citadas por la agencia EFE, no se observa un descenso sostenido de los homicidios. Además, la aprobación presidencial, medida por Ipsos, cayó de 57 % al inicio a 40 % en octubre, mientras que el rechazo casi se duplicó, de 25 % a 49 %. Un balance de cien días no es una sentencia, pero sí una primera señal, y esa señal es de alerta.
+
+Conviene recordar de dónde se partió. Fujimori ganó tras cuatro intentos y con una agenda de mano dura: militarización de la política de seguridad, megapenales inspirados en el modelo de Nayib Bukele y acercamiento a Estados Unidos mediante su adhesión al Escudo de las Américas. Era una apuesta clara y el electorado la respaldó. Por eso mismo, la ciudadanía tiene derecho a exigir resultados medibles y no solo operativos y anuncios.
+
+El Ejecutivo sostiene que está golpeando a las organizaciones criminales, pero la inseguridad cotidiana persiste. Analistas consultados por distintos medios advierten que no se percibe una estrategia definida contra el crimen organizado. A ello se suma un problema de gestión: el Gobierno pidió facultades legislativas en 66 materias por 120 días y la Cámara de Diputados le concedió 20, limitadas a seguridad y a El Niño, por 90 días. Diez días después, un legislador de oposición denunciaba que aún no existía un solo decreto sobre esos asuntos. Es cierto que el Congreso recortó el pedido, pero un Gobierno que reclama poderes extraordinarios debe usarlos con rapidez y con claridad.
+
+La relación con el Parlamento tampoco ayuda. La presidenta llegó a decir que el Congreso ponía a prueba su paciencia, y varios analistas señalan que el Gobierno está solo y sin aliados. Gobernar exige negociar, y la queja no sustituye la construcción de consensos. A esto se añaden los cuestionamientos al proyecto de ley de pequeña minería, que un sector de la oposición considera una ampliación encubierta del Reinfo, y la preferencia por comunicar en redes sociales lo que debería explicarse con datos.
+
+Sería injusto negar que hay acciones en marcha: operativos penitenciarios, terrenos entregados para megapenales y obras de prevención ante El Niño. Pero el tiempo apremia. El Estado declaró emergencia en cientos de distritos y se esperan lluvias desde noviembre, mientras las normas prometidas siguen sin aparecer. Si El Niño llega antes que los decretos, el costo no lo pagarán los ministros, sino las familias que ya conocen las inundaciones. Varios analistas coinciden en que el verdadero balance del Gobierno se hará frente a esa prueba.
+
+Por eso exigimos tres cosas al Ejecutivo. Primero, un cronograma público de los decretos de seguridad y de El Niño, con fechas y responsables. Segundo, un reporte mensual y transparente de homicidios, extorsiones y avance de obras, para que los resultados se midan con datos y no con discursos. Tercero, un diálogo serio con el Congreso y una evaluación honesta del desempeño del gabinete. **Cien días bastan para anunciar; los próximos cien deben bastar para demostrar.**
