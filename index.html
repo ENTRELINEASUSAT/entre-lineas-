@@ -93,7 +93,7 @@ footer{background:var(--ink);color:white;padding:26px 0}.foot{display:flex;align
 // Las publicaciones se leen desde la colección Markdown del repositorio de GitHub.
 const REPO_OWNER = "ENTRELINEASUSAT";
 const REPO_NAME = "entre-lineas-";
-const POSTS_PATH = "contenido/publicaciones";
+const POSTS_PATH = "content/posts";
 let posts = [];
 let currentFilter = "Todos";
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
