@@ -1,10 +1,6 @@
 ---
 title: "Afganistán: cuando ser mujer se convierte en una condena"
 antetitulo: Derechos internacional de los derechos humanos
-subtitulo: >-
-  Las restricciones talibanas amenazan la dignidad, identidad y libertad de
-  millones de mujeres. Esta situación exige una respuesta internacional que
-  garantice sus derechos fundamentales.
 author: Andrea Valentina Flores Sánchez
 category: Artículo
 date: 2026-12-04
