@@ -112,6 +112,8 @@ function parseMarkdownFile(raw, filename) {
     id: filename,
     title: meta.title || filename.replace(/\.md$/i, "").replace(/[-_]/g, " "),
     author: meta.author || "Redacción",
+    antetitulo: meta.antetitulo || "",
+    subtitle: meta.subtitulo || "",
     genre: meta.category || meta.genre || "Artículo",
     date: meta.date || "",
     summary: summary.length > 230 ? summary.slice(0, 227) + "…" : summary,
@@ -140,15 +142,14 @@ function render() {
   if (!list.length) { root.innerHTML = '<div class="empty">Todavía no hay publicaciones en esta categoría. Vuelve pronto.</div>'; return; }
   list.forEach(p => {
     const card = document.createElement("article"); card.className = "article";
-    card.innerHTML = `<div class="type">${esc(p.genre)}</div><h3>${esc(p.title)}</h3><p class="summary">${esc(p.summary)}</p><div class="byline">Por ${esc(p.author)} · ${esc(formatDate(p.date))}</div><a class="read" href="#post=${encodeURIComponent(p.id)}" data-open="${esc(p.id)}">Leer publicación →</a>`;
-    root.appendChild(card);
+   card.innerHTML = `<div class="type">${esc(p.genre)}</div>${p.antetitulo ? `<p class="antetitulo">${esc(p.antetitulo)}</p>` : ""}<h3>${esc(p.title)}</h3>${p.subtitle ? `<p class="subtitle">${esc(p.subtitle)}</p>` : ""}<p class="summary">${esc(p.summary)}</p><div class="byline">Por ${esc(p.author)} · ${esc(formatDate(p.date))}</div><a class="read" href="#post=${encodeURIComponent(p.id)}" data-open="${esc(p.id)}">Leer publicación →</a>`;
   });
 }
 function showPost(id) {
   const p = posts.find(x => String(x.id) === String(id)); if (!p) return;
   document.getElementById("mainHome").classList.add("hidden");
   const el = document.getElementById("articlePage"); el.classList.remove("hidden");
-  el.innerHTML = `<button class="btn light back" id="goBack">← Volver a las publicaciones</button><div class="type-label">${esc(p.genre)}</div><h1>${esc(p.title)}</h1><div class="byline">Por ${esc(p.author)} · ${esc(formatDate(p.date))}</div><div class="article-text">${markdownToSafeHtml(p.content)}</div>`;
+  el.innerHTML = `<button class="btn light back" id="goBack">← Volver a las publicaciones</button><div class="type-label">${esc(p.genre)}</div>${p.antetitulo ? `<p style="font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:#1688bd;margin:22px 0 8px;">${esc(p.antetitulo)}</p>` : ""}<h1>${esc(p.title)}</h1>${p.subtitle ? `<p style="font-size:19px;line-height:1.5;color:#686868;margin:8px 0 22px;">${esc(p.subtitle)}</p>` : ""}<div class="byline">Por ${esc(p.author)} · ${esc(formatDate(p.date))}</div><div class="article-text">${markdownToSafeHtml(p.content)}</div>`;
   document.getElementById("goBack").onclick = () => { el.classList.add("hidden"); document.getElementById("mainHome").classList.remove("hidden"); history.replaceState(null, "", location.pathname); window.scrollTo(0,0); };
   window.scrollTo(0,0);
 }
