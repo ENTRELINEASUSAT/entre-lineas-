@@ -157,7 +157,7 @@ async function loadPosts() {
   const root = document.getElementById("articles");
   root.innerHTML = '<div class="empty">Cargando publicaciones…</div>';
   try {
-    const url = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${POSTS_PATH}?ref=principal`;
+    const url = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${POSTS_PATH}?ref=main`;
     const response = await fetch(url, {headers:{"Accept":"application/vnd.github+json"}});
     if (response.status === 404) { posts = []; render(); return; }
     if (!response.ok) throw new Error("No se pudieron consultar las publicaciones.");
