@@ -1,0 +1,13 @@
+---
+title: Tinajones, una sequía que vuelve a agarrar a Lambayeque desprevenido
+author: Mariajosé Gutiérrez Mestanza
+category: Comentario
+date: 2026-12-04
+---
+Lambayeque, una vez más, vive la preocupación de una inminente sequía en su principal reserva hídrica. El reservorio Tinajones almacena actualmente apenas el 12 % de su volumen útil, mientras el río Chancay aporta entre 2 y 3 metros cúbicos por segundo, una cifra demasiado baja en comparación al nivel de agua que sale del sistema. Esta situación pone en riesgo el abastecimiento de agua potable para más de 600 mil personas de toda la región y las repentinas medidas que se tomaron afectan al sector agrícola el cual ha sido restringido por 30 días de agua potable, dejando nuevamente a los agricultores frente a la incertidumbre.
+
+Pero esta crisis no debería sorprender a nadie. Lambayeque ya ha vivido escenarios similares en el pasado. En diciembre de 2020, Tinajones registraba solo 93 millones de metros cúbicos debido a la ausencia de lluvias y el bajo caudal de Chancay. Cuatro años después, en octubre de 2024, la falta de precipitaciones obligó a suspender el suministro agrícola, afectando cultivos de arroz y caña de azúcar. Incluso en noviembre de ese mismo año, el Proyecto Especial Olmos Tinajones (PEOT) declaró una emergencia por sequía extrema. Si el problema se repite, resulta difícil sostener que seguimos enfrentando un fenómeno excepcional: el problema también está en una gestión que continúa reaccionando cuando el agua ya escasea.
+
+La contradicción resalta aún más al recordar que Lambayeque enfrenta, a su vez, el problema opuesto: Cuando llueve demasiado, el agua se desborda y causa estragos; pero cuando deja de llover, el agua almacenada no alcanza. El problema, entonces, no es únicamente cuánto llueve, sino qué hacemos con el agua cuando la tenemos. No aprovechar mejor los excedentes de los periodos de lluvias mediante almacenamiento y mecanismos de regulación significa dejar pasar la oportunidad de reservar un recurso que luego será indispensable.
+
+Por eso, la respuesta del Gobierno Regional no debería limitarse a restringir el uso del agua cuando Tinajones llega a niveles críticos y esperar la próxima temporada de lluvias. Se necesita una política hídrica a largo plazo que contemple estrategias de almacenamiento, recuperación y mantenimiento, sistemas de monitoreo y alerta temprana, uso eficiente del agua agrícola y alternativas para aprovechar los excedentes durante las épocas de lluvia. Tinajones no necesita otra solución acelerada para sobrevivir a una sequía; necesita que Lambayeque deje de esperar la siguiente emergencia para empezar.
