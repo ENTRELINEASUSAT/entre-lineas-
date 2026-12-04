@@ -1,6 +1,6 @@
 ---
 title: Verdad o Muerte
-author: Jimena Ortiz
+author: Jimena Antonella Ortiz Coronel
 category: Comentario
 date: 2026-12-04
 ---
