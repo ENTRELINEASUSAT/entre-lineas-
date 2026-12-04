@@ -3,7 +3,7 @@ title: Denunciar no basta
 antetitulo: Violencia familiar y medidas de protección
 subtitulo: >-
   Cuando el expediente circula más lento que el agresor, la denuncia se vuelve
-  una apuesta.
+  una apuesta
 author: Juan Arturo Vásquez Solf
 category: Artículo
 date: 2026-12-04
