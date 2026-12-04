@@ -5,7 +5,7 @@ title: >-
 antetitulo: Extorsión al transporte público
 subtitulo: >-
   Más allá de los cupos y los atentados, la intimidación destruye la
-  tranquilidad de los transportistas y sus familias.
+  tranquilidad de los transportistas y sus familias
 author: Priscila Lionela Mogollón Braco
 category: Artículo
 date: 2026-12-04
