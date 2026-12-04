@@ -1,6 +1,6 @@
 ---
 title: EL CEREBRO YA NO QUIERE ESPERAR
-author: Delgado Mimbela Janet
+author: "Janet Delgado Mimbela "
 category: Ensayo
 date: 2026-12-03
 ---
