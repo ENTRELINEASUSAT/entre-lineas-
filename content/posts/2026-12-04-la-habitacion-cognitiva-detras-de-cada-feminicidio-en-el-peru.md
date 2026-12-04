@@ -2,6 +2,7 @@
 title: La habitación cognitiva detrás de cada feminicidio en el Perú
 antetitulo: Una alarma apagada que nos incumbe a todos
 author: Carolina Magdyel Blancas Torres
+category: Artículo
 date: 2026-12-04
 ---
 En el Perú, las mujeres superan la mitad de la población total y, pese a ello, conviven a diario con el riesgo letal de la violencia de género en sus propias casas y barrios. Desde que en 2011 se tipificó penalmente el feminicidio y luego se promulgó la Ley 30364, el Estado peruano apostó por frenar estos crímenes subiendo las penas y armando protocolos de atención. ¿El resultado? Más de cien mujeres asesinadas cada año y cientos de tentativas reportadas por el Ministerio de la Mujer y Poblaciones Vulnerables (MIMP). Castigar con mayor dureza fue un primer paso necesario, sí, pero resultó insuficiente frente a la habituación cognitiva, el verdadero engranaje silencioso detrás de esta crisis: un proceso mental mediante el cual una sociedad expuesta sin tregua a la agresión apaga su alarma y se termina acostumbrando al paisaje de terror que viven las mujeres todos los días.
