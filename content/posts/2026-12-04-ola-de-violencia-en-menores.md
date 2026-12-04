@@ -4,7 +4,7 @@ subtitulo: >-
   Para muchos la etapa escolar es de los mejores momentos de la vida, pero poco
   se habla de los alumnos que no reciben un buen trato e incluso son víctimas de
   bullying.
-author: Jimena Antonella Ortiz Coronel
+author: Jimena Ortiz Coronel
 category: Columna
 date: 2026-12-04
 ---
