@@ -1,6 +1,6 @@
 ---
 title: "Las Brujas de Owens: mucho poder, pero poca evolución"
-antetitulo: "CRÍTICA CINEMATOGRÁFICA | FANTASÍA Y REPRESENTACIÓN FEMENINA "
+antetitulo: Crítica cinematográfica | Fantasía y representación femenina
 author: Janet Delgado Mimbela
 category: Crítica
 date: 2026-12-04
