@@ -1,5 +1,5 @@
 ---
-title: EL CEREBRO YA NO QUIERE ESPERAR
+title: El cerebro ya no quiere esperar
 author: "Janet Delgado Mimbela "
 category: Ensayo
 date: 2026-12-03
