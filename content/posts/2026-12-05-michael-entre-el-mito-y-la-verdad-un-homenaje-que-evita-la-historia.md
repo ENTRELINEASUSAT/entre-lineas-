@@ -1,0 +1,19 @@
+---
+title: "Michael: Entre el mito y la verdad, ¿un homenaje que evita la historia?"
+author: Ivania Paico Valdivieso
+category: Crítica
+date: 2026-12-04
+---
+La película Michael, dirigida por Antoine Fuqua y protagonizada por Jaafar Jackson, es una obra biográfica que relata parte de la vida y carrera artística de Michael Jackson. La cinta muestra su paso por los Jackson 5 hasta convertirse en una estrella mundial, destacando su talento, esfuerzo y deseo de independencia. 
+
+En el aspecto cinematográfico, sobresalen la fotografía, el vestuario, la escenografía y las recreaciones de sus presentaciones musicales. Jaafar Jackson logra representar con precisión los movimientos, gestos y energía de su tío. Momentos como la presentación de Billie Jean en Motown 25, en 1983, y el impacto del álbum Thriller permiten apreciar la influencia que tuvo Michael en la música y el espectáculo. Sin embargo, considero que la película da mayor importancia a reproducir sus éxitos que a profundizar en su personalidad. 
+
+Para analizar su narrativa, se puede utilizar la teoría del viaje del héroe, propuesta por Joseph Campbell. Esta plantea que un protagonista atraviesa dificultades y transformaciones hasta alcanzar un objetivo. En la película, Michael aparece como un joven que comienza su carrera con los Jackson 5, enfrenta la exigencia de su padre, Joe Jackson, y busca construir una identidad artística propia. Su crecimiento como solista, especialmente con los álbumes Off the Wall (1979) y Thriller (1982), representa su transformación y reconocimiento. No obstante, esta estructura también puede convertirlo en una figura heroica, dejando en segundo plano sus contradicciones y conflictos personales. 
+
+La película también presenta acontecimientos importantes, como el accidente ocurrido durante la grabación de un comercial de Pepsi en 1984, que le provocó quemaduras en el cuero cabelludo. Este episodio permite observar el costo físico y emocional de su carrera. Asimismo, su participación en proyectos musicales y humanitarios, como We Are the World (1985), ayuda a comprender otras dimensiones de su trayectoria que merecen ser contextualizadas. 
+
+Un aspecto importante es que la historia termina en 1988, durante la etapa de la gira Bad. Esta decisión deja fuera acontecimientos posteriores, entre ellos las acusaciones públicas que surgieron en 1993. Según información publicada por Variety, el guion original incluía esa etapa, pero tuvo que modificarse por un acuerdo legal relacionado con Jordan Chandler. También es necesario recordar que, en el juicio penal de 2005 relacionado con las acusaciones de Gavin Arvizo, Jackson fue declarado no culpable de todos los cargos. Estos hechos deben distinguirse y tratarse con responsabilidad, sin presentar acusaciones como hechos probados. 
+
+Desde una mirada crítica, la participación del entorno familiar y del patrimonio de Michael Jackson en la producción también invita a reflexionar sobre las industrias culturales. La vida de un artista puede convertirse en un producto de entretenimiento y, al mismo tiempo, en una forma de construir o proteger su imagen pública. Por eso, es importante preguntarse qué aspectos de su historia se eligen mostrar y cuáles quedan fuera.
+
+En conclusión, Michael consigue rendir homenaje al talento y al legado musical del artista, pero ofrece una visión parcial de su vida. Considero que una película biográfica no tiene que condenar ni idealizar a su protagonista, sino presentar una historia que permita comprenderlo en toda su complejidad. El filme destaca al ícono musical, pero deja abierta la pregunta de si también logra mostrar al ser humano detrás del mito.
