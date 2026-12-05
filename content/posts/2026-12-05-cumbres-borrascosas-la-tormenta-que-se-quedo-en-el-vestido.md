@@ -1,0 +1,23 @@
+---
+title: "«Cumbres borrascosas»: la tormenta que se quedó en el vestido"
+antetitulo: Crítica de cine | «Wuthering Heights» (2026)
+subtitulo: >-
+  Emerald Fennell convierte los páramos en pasarela y entrega una película
+  deslumbrante a la vista, pero fría en el pulso
+author: Andrea Flores Sánchez
+category: Crítica
+date: 2026-12-04
+---
+Hay películas que arden y otras que posan junto al fuego; la de Emerald Fennell pertenece a las segundas. Su Cumbres borrascosas es una puesta en escena fastuosa con un pulso dramático tibio: abre con una promesa que el resto del filme no logra cumplir (Berardinelli, 2026). Esa promesa es la hoguera: un ahorcamiento público que confunde la muerte con el deseo y anuncia un amor carnal, peligroso y fuera de control. Pero, tras encender la leña, Fennell se queda mirando las llamas. Aun así, la recomiendo en pantalla grande, para quien quiera gozar de su factura y no para quien busque la herida abierta de Brontë. 
+
+La vara de medir no puede ser la fidelidad. Según Hutcheon (2006), la adaptación es una reinterpretación con vida propia, y juzgarla solo por su apego al original es un error de método. Fennell, con Margot Robbie y Jacob Elordi como Catherine y Heathcliff, lo asume desde el título: explicó que hacía «una versión» y no la novela, y, como casi todas, solo recoge la primera mitad del libro. Pero al priorizar la intensidad emocional sobre la fidelidad, fija su propio listón: si renuncia al libro, el calor es lo único que puede justificar su relectura. 
+
+En la fotografía y el color hay resplandor, pero no calor. Linus Sandgren encuadra los páramos como un personaje que devuelve a los amantes su propio tormento, y sustituye el claroscuro gótico por una iluminación moderna y sensual. La paleta cromática se vuelve signo: Catherine oscila entre el rojo del deseo y la sangre y un blanco casi espectral, y su vestido negro, según la diseñadora Jacqueline Durran, fue ideado para brillar bajo la luz lunar. Sin embargo, ArtReview define esta apuesta como una estética de la superficie: es la luz de una vitrina, no la de una hoguera. Hasta la casa de los Earnshaw, en ruina y con las chimeneas frías (Berardinelli, 2026), parece una metáfora involuntaria. 
+
+En el plano del sentido, la pregunta es si el vínculo entre Catherine y Heathcliff es un gran romance o una relación destructiva. Fennell se inclina por lo segundo: levanta una pasión nociva y autodestructiva, expresada con un erotismo salvaje y grotesco. Pero su construcción narrativa la enfría. Tras el arranque hedonista, el erotismo se reduce a una estética sadomasoquista decorativa, las escenas amorosas buscan un calor que no llega y las canciones anacrónicas distraen más de lo que avivan (Berardinelli, 2026). Para Far Out, es una adaptación sorprendentemente mansa de una historia feroz, y The Spinoff habla de un vacío emocional que nace de exaltar el amor sin renunciar a la crueldad de los personajes (The Spinoff, 2026). 
+
+El conflicto tampoco arde porque los personajes no se atizan entre sí. Al concentrarse solo en el romance, y dejar fuera la segunda generación y buena parte de lo sobrenatural, la estructura narrativa carga sobre la pareja un peso que no sostiene: las actuaciones son demasiado contenidas, falta química entre Robbie y Elordi y Heathcliff se parece más a un avatar que a un personaje (Berardinelli, 2026). Little White Lies lo resume como una visión maximalista que busca escandalizar, pero carece de profundidad y de corazón (Strong,
+
+2026). Y la polémica por la edad del reparto y por un Heathcliff ya no de piel oscura, como en la novela, le quita combustible a su condición de marginado. 
+
+Esa tibieza encaja con la lógica de la industria cultural: el filme viaja de las salas de cine al streaming y compite en un mercado masivo, donde la cultura se convierte en mercancía, tal como advierten Horkheimer y Adorno (1944/1998), donde el deseo se vende como espectáculo y la belleza deja de ser un medio para ser el producto. La crítica quedó dividida: NPR la halla más fotogénica que conmovedora, mientras Awards Radar celebra el trabajo más hermoso de Fennell (Awards Radar, 2026). Si la crítica puede conceder o restar valor (Etxeberria, 2014), aquí corresponde reconocerle su luz y negarle su llama: la promesa del ahorcamiento era una hoguera, y lo que queda es un hogar bellamente decorado, pero sin fuego. Véanla por los ojos, pero no esperen que les caliente el corazón.
